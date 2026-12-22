@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Main.jpg" width="100%">
+</p>
+
 # 🤖 Enterprise AI Support Agent
 
 AI powered customer support agent built with Python, FastAPI, Gemini and n8n
